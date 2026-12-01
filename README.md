@@ -7,6 +7,8 @@ management systems over Bluetooth and shows them on a web page styled after the 
 daily statistics, an exact *end of charge* log, CSV export and MQTT auto-discovery for Home Assistant.
 No ESPHome, no YAML, no compiling required: flash one file, connect to the setup Wi-Fi, done.
 
+*Developed with the help of [Claude](https://claude.ai) (Anthropic) — firmware, web interface, tests and documentation.*
+
 <p>
 <img src="docs/images/status-all.png" width="64%" alt="Status page, two batteries side by side">
 <img src="docs/images/phone-status.png" width="26%" alt="Status page on a phone">
@@ -410,6 +412,7 @@ test/                 host tests
 - JK02 Bluetooth and GPS-port protocol details from
   [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) and
   [fl4p/batmon-ha](https://github.com/fl4p/batmon-ha). Thank you!
+- Developed with the help of [Claude](https://claude.ai), an AI assistant by Anthropic.
 - Case: [Printables model 1129840](https://www.printables.com/model/1129840-time-of-flight-case-esp32-c3-super-mini-vl53l1x-ti) by its author.
 
 This project is not affiliated with Jikong / JK BMS. Use at your own risk.

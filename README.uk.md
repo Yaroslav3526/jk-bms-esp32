@@ -13,6 +13,8 @@
 [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) (компонент `jk_bms_ble`) та
 [fl4p/batmon-ha](https://github.com/fl4p/batmon-ha).
 
+*Розроблено з використанням [Claude](https://claude.ai) (Anthropic) — прошивка, веб-інтерфейс, тести й документація.*
+
 ## Перевірене обладнання
 
 | Пристрій | Підключення | Стан |
