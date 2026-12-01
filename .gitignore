@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+release/
+test/test_uart
+test/test_stats
+__pycache__/
